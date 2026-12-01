@@ -12,6 +12,8 @@ import { ContainerComponent } from './shared/container/container.component';
 import { CardBuscaComponent } from './shared/card-busca/card-busca.component';
 import { CardDepoimentoComponent } from './shared/card-depoimento/card-depoimento.component';
 import { FormBuscaComponent } from './shared/form-busca/form-busca.component';
+import { BotaoControleComponent } from './shared/botao-controle/botao-controle.component'; // Angular Material para criar modais
+import { ModalComponent } from './shared/modal/modal.component'; // Angular Material campos de entrada de data nativos
 
 import { HomeComponent } from './pages/home/home.component';
 
@@ -26,8 +28,8 @@ import { MatChipsModule } from '@angular/material/chips'; // Angular Material ch
 import { MatFormFieldModule } from '@angular/material/form-field'; // Angular Material campos de formulário
 import { MatInputModule } from '@angular/material/input'; // Angular Material campos de entrada de dados
 import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
-import { MatNativeDateModule } from '@angular/material/core'; // Angular Material campos de entrada de data nativos
-
+import { MatNativeDateModule } from '@angular/material/core';
+import { MatDialogModule } from '@angular/material/dialog';
 @NgModule({
   declarations: [
     AppComponent,
@@ -39,7 +41,9 @@ import { MatNativeDateModule } from '@angular/material/core'; // Angular Materia
     HomeComponent,
     CardBuscaComponent,
     CardDepoimentoComponent,
-    FormBuscaComponent
+    FormBuscaComponent,
+    ModalComponent,
+    BotaoControleComponent
   ],
   imports: [
     BrowserModule,
@@ -54,7 +58,8 @@ import { MatNativeDateModule } from '@angular/material/core'; // Angular Materia
     MatFormFieldModule,
     MatInputModule,
     MatDatepickerModule,
-    MatNativeDateModule
+    MatNativeDateModule,
+    MatDialogModule
   ],
   providers: [],
   bootstrap: [AppComponent]
