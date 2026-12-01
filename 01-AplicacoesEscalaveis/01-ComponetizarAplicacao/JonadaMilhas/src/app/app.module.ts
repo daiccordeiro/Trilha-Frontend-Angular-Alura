@@ -23,6 +23,10 @@ import { MatCardModule } from '@angular/material/card'; //Angular Material cards
 import { MatButtonToggleModule } from '@angular/material/button-toggle'; //Angular Material botão toggle
 import { MatIconModule } from '@angular/material/icon'; // Angular Material ícones
 import { MatChipsModule } from '@angular/material/chips'; // Angular Material chips(etiquetas)
+import { MatFormFieldModule } from '@angular/material/form-field'; // Angular Material campos de formulário
+import { MatInputModule } from '@angular/material/input'; // Angular Material campos de entrada de dados
+import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
+import { MatNativeDateModule } from '@angular/material/core'; // Angular Material campos de entrada de data nativos
 
 @NgModule({
   declarations: [
@@ -46,7 +50,11 @@ import { MatChipsModule } from '@angular/material/chips'; // Angular Material ch
     MatCardModule,
     MatButtonToggleModule,
     MatIconModule,
-    MatChipsModule
+    MatChipsModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatDatepickerModule,
+    MatNativeDateModule
   ],
   providers: [],
   bootstrap: [AppComponent]
