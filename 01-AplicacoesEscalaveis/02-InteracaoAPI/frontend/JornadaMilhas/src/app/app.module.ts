@@ -16,6 +16,7 @@ import { BotaoControleComponent } from './shared/botao-controle/botao-controle.c
 import { ModalComponent } from './shared/modal/modal.component'; // Angular Material campos de entrada de data nativos
 
 import { HomeComponent } from './pages/home/home.component';
+import { PromocoesComponent } from './pages/home/promocoes/promocoes.component';
 
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 
@@ -30,6 +31,8 @@ import { MatInputModule } from '@angular/material/input'; // Angular Material ca
 import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
 import { MatNativeDateModule } from '@angular/material/core';
 import { MatDialogModule } from '@angular/material/dialog';
+
+import { HttpClientModule } from '@angular/common/http';
 @NgModule({
   declarations: [
     AppComponent,
@@ -43,7 +46,8 @@ import { MatDialogModule } from '@angular/material/dialog';
     CardDepoimentoComponent,
     FormBuscaComponent,
     ModalComponent,
-    BotaoControleComponent
+    BotaoControleComponent,
+    PromocoesComponent
   ],
   imports: [
     BrowserModule,
@@ -59,7 +63,8 @@ import { MatDialogModule } from '@angular/material/dialog';
     MatInputModule,
     MatDatepickerModule,
     MatNativeDateModule,
-    MatDialogModule
+    MatDialogModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]
