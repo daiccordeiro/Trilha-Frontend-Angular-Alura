@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 
-import { PromocaoService } from '../../../core/servicos/promocao.service';
+import { PromocaoService } from '../../../core/services/promocao.service';
 import { Promocao } from '../../../core/types/types';
 
 @Component({

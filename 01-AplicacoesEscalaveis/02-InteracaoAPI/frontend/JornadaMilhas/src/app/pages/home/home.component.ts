@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PromocaoService } from '../../core/servicos/promocao.service';
+import { PromocaoService } from '../../core/services/promocao.service';
 
 @Component({
   selector: 'app-home',
