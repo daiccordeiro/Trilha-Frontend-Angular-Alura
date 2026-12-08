@@ -1,5 +1,8 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { HttpClientModule } from '@angular/common/http';
+import { ReactiveFormsModule } from '@angular/forms';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 
 import { AppRoutingModule } from './app-routing.module';
 
@@ -14,11 +17,11 @@ import { CardDepoimentoComponent } from './shared/card-depoimento/card-depoiment
 import { FormBuscaComponent } from './shared/form-busca/form-busca.component';
 import { BotaoControleComponent } from './shared/botao-controle/botao-controle.component'; // Angular Material para criar modais
 import { ModalComponent } from './shared/modal/modal.component'; // Angular Material campos de entrada de data nativos
+import { DropdownUfComponent } from './shared/form-busca/dropdown-uf/dropdown-uf.component'; // Componente para exibir o dropdown de UFs no formulário de busca
 
 import { HomeComponent } from './pages/home/home.component';
 import { PromocoesComponent } from './pages/home/promocoes/promocoes.component';
-
-import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { DepoimentosComponent } from './pages/home/depoimentos/depoimentos.component';
 
 import { MatToolbarModule } from '@angular/material/toolbar'; //Angular Material Toolbar
 import { MatButtonModule } from '@angular/material/button'; //Angular Material botões
@@ -29,11 +32,10 @@ import { MatChipsModule } from '@angular/material/chips'; // Angular Material ch
 import { MatFormFieldModule } from '@angular/material/form-field'; // Angular Material campos de formulário
 import { MatInputModule } from '@angular/material/input'; // Angular Material campos de entrada de dados
 import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
-import { MatNativeDateModule } from '@angular/material/core';
-import { MatDialogModule } from '@angular/material/dialog';
+import { MatNativeDateModule } from '@angular/material/core'; // Angular Material campos de entrada de data nativos
+import { MatDialogModule } from '@angular/material/dialog'; // Angular Material para criar modais
+import { MatAutocompleteModule } from '@angular/material/autocomplete'; // Angular Material campos de entrada com autocomplete
 
-import { HttpClientModule } from '@angular/common/http';
-import { ReactiveFormsModule } from '@angular/forms';
 @NgModule({
   declarations: [
     AppComponent,
@@ -48,7 +50,9 @@ import { ReactiveFormsModule } from '@angular/forms';
     FormBuscaComponent,
     ModalComponent,
     BotaoControleComponent,
-    PromocoesComponent
+    PromocoesComponent,
+    DropdownUfComponent,
+    DepoimentosComponent
   ],
   imports: [
     BrowserModule,
@@ -65,6 +69,7 @@ import { ReactiveFormsModule } from '@angular/forms';
     MatDatepickerModule,
     MatNativeDateModule,
     MatDialogModule,
+    MatAutocompleteModule,
     HttpClientModule,
     ReactiveFormsModule
   ],
