@@ -1,9 +1,9 @@
 import { Component, Input, OnInit } from '@angular/core';
+import { FormControl } from '@angular/forms';
+import { map, Observable, startWith } from 'rxjs';
 
 import { UnidadeFederativaService } from '../../../core/services/unidade-federativa.service';
 import { UnidadeFederativa } from '../../../core/types/types';
-import { FormControl } from '@angular/forms';
-import { map, Observable, startWith } from 'rxjs';
 
 @Component({
   selector: 'app-dropdown-uf',

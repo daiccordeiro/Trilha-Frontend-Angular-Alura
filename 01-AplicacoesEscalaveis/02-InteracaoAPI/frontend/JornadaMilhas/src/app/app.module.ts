@@ -34,7 +34,8 @@ import { MatInputModule } from '@angular/material/input'; // Angular Material ca
 import { MatDatepickerModule } from '@angular/material/datepicker'; // Angular Material campos de entrada de data
 import { MatNativeDateModule } from '@angular/material/core'; // Angular Material campos de entrada de data nativos
 import { MatDialogModule } from '@angular/material/dialog'; // Angular Material para criar modais
-import { MatAutocompleteModule } from '@angular/material/autocomplete'; // Angular Material campos de entrada com autocomplete
+import { MatAutocompleteModule } from '@angular/material/autocomplete';
+import { SeletorPassageiroComponent } from './shared/seletor-passageiro/seletor-passageiro.component'; // Angular Material campos de entrada com autocomplete
 
 @NgModule({
   declarations: [
@@ -52,7 +53,8 @@ import { MatAutocompleteModule } from '@angular/material/autocomplete'; // Angul
     BotaoControleComponent,
     PromocoesComponent,
     DropdownUfComponent,
-    DepoimentosComponent
+    DepoimentosComponent,
+    SeletorPassageiroComponent
   ],
   imports: [
     BrowserModule,
