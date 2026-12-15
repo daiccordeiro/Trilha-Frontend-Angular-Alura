@@ -140,7 +140,7 @@
 - Acesse no navegador: http://localhost:4200
 ```
 
-**Com os serviços em execução, acesse o Swagger em http://localhost:8080/api para consultar os endpoints da API**
+- Com os serviços em execução, acesse o Swagger em http://localhost:8080/api para consultar os endpoints da API
 ---
 
 ## Anotações importantes
