@@ -113,8 +113,8 @@
 ---
 
 ## Preview do projeto
-<p align="center">	<
-  <img src="./src/assets/JornadaMilhasAPI.gif" alt="Demonstração JornadaMilhas API" width="50%"/>
+<p align="center">
+  <img src="JornadaMilhasAPI.gif" alt="Demonstração JornadaMilhas API" width="50%"/>  
 </p>
 
 ## Tecnologias
